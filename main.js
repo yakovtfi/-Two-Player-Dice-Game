@@ -139,7 +139,7 @@ const loadGame = function () {
     player1El.classList.remove('player--active', 'player--winner');
     document.querySelector(`.player--${activePlayer}`).classList.add('player--active');
 
-    alert(`Game Loaded from ${new Date(state.date).toLocaleString()} `);
+    alert(`Game Loaded from ${new Date(State.date).toLocaleString()} `);
 } else {
     alert("No saved game found!");
     }
